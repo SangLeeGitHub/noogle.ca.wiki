@@ -10,3 +10,4 @@ Thanks for your contributions in advance.<br>
 ***
 
 # Contents good to know
+* [DML, DDL, TCL 이란?](https://brownbears.tistory.com/180)
